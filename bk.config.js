@@ -12,6 +12,10 @@ module.exports = {
   // webpack config 配置
   configureWebpack() {
     return {
+      ignoreWarnings: [
+        /equals-new-object/,
+        /bk-magic-vue/,
+      ],
       devServer: {
         setupMiddlewares: mockServer,
       },
