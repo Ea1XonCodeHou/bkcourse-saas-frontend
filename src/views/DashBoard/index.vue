@@ -1,13 +1,9 @@
 <template>
-  <div class="DashBoard" style="height: 2000px">
-
-
+  <div class="dashboard">
     <iframe
-        src="https://apps.ce.bktencent.com/bk-vision/embed/?uid=Ue63mP9Mt2urzJWBt9hoP7&bk_app_id=&bk_app_list=['bkcource']&name=&show_copyright=True&watermark=True&time_readonly=False&show_time=True&show_refresh=True&start_time=now/d&end_time=now/d&preview=False&hide_toolbox=False&hide_filter=False&panels=&refresh=False"
-        style="height: 100%;width: 100%;border: 1px solid rgb(220, 222, 229);">
+      :src="dashboardUrl"
+      class="dashboard-frame">
     </iframe>
-
-
   </div>
 </template>
 
@@ -16,7 +12,7 @@ export default {
   components: {},
   data() {
     return {
-      initDateTime: new Date(),
+      dashboardUrl: 'https://apps.ce.bktencent.com/bk-vision/embed/?uid=WYkUZHQ8qidTAH9BThMqdS&bk_app_id=&bk_app_list=[\'bkvision-eaxon\']&name=&show_copyright=True&watermark=True&time_readonly=False&show_time=True&show_refresh=True&start_time=now/d&end_time=now/d&preview=False&hide_toolbox=False&hide_filter=False&panels=&refresh=False',
     };
   },
   created() {
@@ -25,3 +21,16 @@ export default {
   },
 };
 </script>
+
+<style scoped>
+.dashboard {
+  height: calc(100vh - 170px);
+  min-height: 720px;
+}
+
+.dashboard-frame {
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgb(220, 222, 229);
+}
+</style>
